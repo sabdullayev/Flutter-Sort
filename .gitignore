@@ -11,6 +11,9 @@
 .svn/
 .swiftpm/
 migrate_working_dir/
+lib/Header.dart
+lib/buttons.dart
+lib/Classes.dart
 
 # IntelliJ related
 *.iml
